@@ -1,0 +1,18 @@
+gcp-genai-pocs
+Copyright 2026 Prachi Tiwari
+
+This repository contains code adapted from the Google Codelabs course
+"ADK Agentic Pattern with Memory & MCP"
+(https://codelabs.developers.google.com/adkcourse/instructions),
+source repository https://github.com/cuppibla/adk_tutorial.
+The codelab states that its code samples are licensed under the
+Apache License, Version 2.0.
+
+Files under poc-01-adk-agent-patterns/app/ are derived from that source.
+Changes made in this repository:
+- moved the agents into poc-01-adk-agent-patterns/app/
+- removed the local .env file and virtual environment
+- added .env.example, scripts/setup_venv.sh, documentation and CI
+
+All other files (README files, docs/, scripts/, .github/) are original to
+this repository and are also licensed under the Apache License, Version 2.0.
